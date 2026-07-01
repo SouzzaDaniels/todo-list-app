@@ -1,17 +1,20 @@
-# todo_list_app
+# To-Do List App
 
-A new Flutter project.
+Aplicativo de gerenciamento de tarefas feito em Flutter.
 
-## Getting Started
+## Funcionalidades
+- Cadastro e edição de tarefas (descrição, data/hora, prioridade)
+- Lista ordenada por data e hora
+- Marcação de tarefas como concluídas
+- Exclusão de tarefas
+- Filtros por data e prioridade
+- Persistência local com SQLite
 
-This project is a starting point for a Flutter application.
+## Como rodar o projeto
+\`\`\`bash
+flutter pub get
+flutter run
+\`\`\`
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Download
+O APK para instalação direta no Android está disponível na aba **Releases** deste repositório.
